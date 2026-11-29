@@ -6,7 +6,6 @@ import './App.css'
 import Glist from './component/Glist'
 import 'bootstrap/dist/css/bootstrap.min.css'
 import 'bootstrap/dist/js/bootstrap.js'
-import Practice from './component/Practice'
 function App() {
  
 
